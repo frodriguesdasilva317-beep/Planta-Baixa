@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Planta Baixa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="topo">
+  <h1>Minha Planta Baixa</h1>
+  <p class="instrucao">Clique em um cômodo da planta para ver o nome dele.</p>
+
+  <div class="planta">
+    <img src="planta.png" alt="Planta baixa da casa com os cômodos identificados">
+
+    <!-- Áreas clicáveis posicionadas conforme a imagem enviada -->
+    <a class="comodo suite" href="#suite" aria-label="Abrir Suíte" title="Suíte"></a>
+    <a class="comodo banheiro-superior" href="#banheiro-superior" aria-label="Abrir Banheiro superior" title="Banheiro"></a>
+    <a class="comodo espaco-luz" href="#espaco-luz" aria-label="Abrir Espaço de luz" title="Espaço de luz"></a>
+    <a class="comodo banheiro-inferior" href="#banheiro-inferior" aria-label="Abrir Banheiro inferior" title="Banheiro"></a>
+    <a class="comodo corredor" href="#corredor" aria-label="Abrir Corredor" title="Corredor"></a>
+    <a class="comodo escritorio" href="#escritorio" aria-label="Abrir Escritório" title="Escritório"></a>
+    <a class="comodo dormitorio" href="#dormitorio" aria-label="Abrir Dormitório" title="Dormitório"></a>
+    <a class="comodo gourmet" href="#gourmet" aria-label="Abrir Gourmet" title="Gourmet"></a>
+    <a class="comodo sala" href="#sala" aria-label="Abrir Sala" title="Sala"></a>
+    <a class="comodo cozinha" href="#cozinha" aria-label="Abrir Cozinha" title="Cozinha"></a>
+  </div>
+
+  <!-- O nome aparece quando o link correspondente é clicado -->
+  <section class="informacoes" aria-live="polite">
+    <div class="info" id="suite"><h2>Suíte</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="banheiro-superior"><h2>Banheiro</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="espaco-luz"><h2>Espaço de luz</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="banheiro-inferior"><h2>Banheiro</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="corredor"><h2>Corredor</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="escritorio"><h2>Escritório</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="dormitorio"><h2>Dormitório</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="gourmet"><h2>Gourmet</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="sala"><h2>Sala</h2><a href="#topo">Voltar para a planta</a></div>
+    <div class="info" id="cozinha"><h2>Cozinha</h2><a href="#topo">Voltar para a planta</a></div>
+  </section>
+</body>
+</html>

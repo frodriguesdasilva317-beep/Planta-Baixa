@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #222;
+  background: #f2f2f2;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.instrucao {
+  margin: 0 0 18px;
+  color: #555;
+}
+
+/* A imagem e os links ficam dentro desta caixa de referência. */
+.planta {
+  position: relative;
+  width: min(100%, 434px);
+  margin: 0 auto;
+  line-height: 0;
+}
+
+.planta img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Todas as áreas clicáveis são transparentes e acompanham a imagem. */
+.comodo {
+  position: absolute;
+  display: block;
+  border: 2px solid rgba(0, 75, 220, 0.75);
+  background: rgba(255, 255, 0, 0.04);
+  cursor: pointer;
+  line-height: normal;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.comodo:hover,
+.comodo:focus-visible {
+  background: rgba(255, 230, 0, 0.35);
+  border-color: #e0a800;
+  outline: none;
+}
+
+/* Coordenadas em porcentagem calculadas para a imagem de 434 x 831 px. */
+.suite {
+  left: 21.9%; top: 0.6%; width: 53.5%; height: 23.2%;
+}
+
+.banheiro-superior {
+  left: 0.9%; top: 11.9%; width: 20.3%; height: 20.2%;
+}
+
+.espaco-luz {
+  left: 0.9%; top: 32.3%; width: 20.3%; height: 8.4%;
+}
+
+.banheiro-inferior {
+  left: 0.9%; top: 40.9%; width: 20.3%; height: 18.9%;
+}
+
+.corredor {
+  left: 22.1%; top: 24%; width: 14.5%; height: 36%;
+}
+
+.escritorio {
+  left: 36.9%; top: 24.6%; width: 38.5%; height: 15.6%;
+}
+
+.dormitorio {
+  left: 36.9%; top: 40.8%; width: 38.5%; height: 15.5%;
+}
+
+.gourmet {
+  left: 54.4%; top: 56.1%; width: 44.2%; height: 19.5%;
+}
+
+.sala {
+  left: 0.9%; top: 60.1%; width: 53%; height: 38.8%;
+}
+
+.cozinha {
+  left: 54.6%; top: 75.7%; width: 43.8%; height: 23.2%;
+}
+
+/* As informações começam escondidas e aparecem pelo :target. */
+.informacoes {
+  width: min(100%, 434px);
+  margin: 18px auto 0;
+  line-height: 1.4;
+}
+
+.info {
+  display: none;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+}
+
+.info:target {
+  display: block;
+}
+
+.info h2 {
+  margin: 0 0 8px;
+}
+
+.info a {
+  color: #1457b8;
+}
